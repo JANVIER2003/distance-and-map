@@ -1,0 +1,84 @@
+
+    body {
+  font-family: 'Roboto', sans-serif;
+  }
+
+    #allContain{
+      background-color: rgb(23, 77, 124);
+      margin: 3px;
+      border: none;
+      cursor: pointer;
+      border-radius: 10px;
+      display: flex;
+
+    }
+    
+    #container{
+  display: flex;
+  width: 100vw;
+}
+
+    #div1,#div2{
+      width: 50%;
+      background-color: aliceblue;
+      cursor: pointer;
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+      text-align: center; 
+      align-items: center; 
+      margin: 6px;
+    }
+
+    #buttonResults {
+  display: block;
+  width: 90%;
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 15px;
+  text-align: center;
+  font-size: 18px;
+  border-radius: 10px;
+  background-color: #f0f8ff;
+  border: 2px solid #1565c0;
+  color: #000;
+}
+ #map{
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 15px;
+  text-align: center;
+  font-size: 18px;
+  border-radius: 10px;
+  background-color: #f0f8ff;
+  border: 2px solid #1565c0;
+  color: #000;
+}
+
+    #downDiv{
+      width: 100%;
+    }
+   
+    #div2:hover,#div1:hover{
+      background-color: hsl(208, 100%, 94%);
+    }
+    #ClickTogetDistance{
+      background-color: aliceblue;
+      border: none;
+      cursor: pointer;
+      margin: 10px;
+      border: none;
+      cursor: pointer;
+      border-radius: 10px;
+    }
+    #ClickTogetDistance:hover{
+     background-color: hsl(208, 100%, 94%);
+    
+    }
+    #head1{
+      display: contents;
+      align-items: center;
+    }
+
